@@ -6,3 +6,4 @@
 
 ## Chrome
 * Chrome/Chrome.sh - Used to enforce policies on MacOS
+* Chrome/Chrome.ps1 - Used to enforce policies on Windows
