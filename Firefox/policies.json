@@ -1,0 +1,233 @@
+{
+  "policies": {
+    "DisableFirefoxStudies": true,
+    "DisableTelemetry": true,
+    "DisableFirefoxAccounts": true,
+    "PasswordManagerEnabled": false,
+    "OfferToSaveLogins": false,
+    "DisableFormHistory": true,
+    "DontCheckDefaultBrowser": true,
+    "NewTabPage": false,
+    "DisablePocket": true,
+    "NoDefaultBookmarks": true,
+    "AlwaysAskWhereToSaveDownloads": true,
+    "EnableTrackingProtection": {
+      "Value": true,
+      "Locked": true,
+      "Cryptomining": true,
+      "Fingerprinting": true
+    },
+    "FirefoxHome": {
+      "SponsoredStories": false,
+      "SponsoredTopSites": false,
+      "SponsoredPocket": false,
+      "TopSites": false,
+      "Highlights": false,
+      "Snippets": false,
+      "Stories": false,
+      "Weather": false,
+      "Locked": true
+    },
+    "Preferences": {
+      "browser.newtabpage.activity-stream.feeds.widgets": false,
+      "browser.newtabpage.activity-stream.showWidgets": false,
+      "browser.newtabpage.activity-stream.discoverystream.enabled": false,
+      "browser.download.useDownloadDir": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "privacy.donottrackheader.enabled": {
+        "Value": true,
+        "Status": "locked"
+      },
+      "privacy.globalprivacycontrol.enabled": {
+        "Value": true,
+        "Status": "locked"
+      },
+      "datareporting.healthreport.uploadEnabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "datareporting.policy.dataSubmissionEnabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "toolkit.telemetry.unified": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "toolkit.telemetry.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.ping-centre.telemetry": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.newtabpage.activity-stream.telemetry": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.search.suggest.enabled": {
+        "Value": true,
+        "Status": "locked"
+      },
+      "browser.urlbar.suggest.searches": {
+        "Value": true,
+        "Status": "locked"
+      },
+      "geo.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "geo.provider.mscom": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.search.geoip.url": {
+        "Value": "",
+        "Status": "locked"
+      },
+      "dom.netinfo.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "media.peerconnection.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "privacy.usercontext.aboutnewtab.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "dom.private-attribution.submission.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "datareporting.healthreport.about.reportUrl": {
+        "Value": "",
+        "Status": "locked"
+      },
+      "toolkit.telemetry.server": {
+        "Value": "",
+        "Status": "locked"
+      },
+      "telemetry.daily_ping_enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.vpn_promo.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.getAddons.cache.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.telemetry.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.safebrowsing.downloads.remote.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.safebrowsing.malware.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.safebrowsing.phishing.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "network.captive-portal-service.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "browser.send_pings": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.getAddons.showPane": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.webservice.discoverURL": {
+        "Value": "",
+        "Status": "locked"
+      },
+      "browser.safebrowsing.provider.mozilla.updateURL": {
+        "Value": "",
+        "Status": "locked"
+      },
+      "browser.safebrowsing.provider.mozilla.gethashURL": {
+        "Value": "",
+        "Status": "locked"
+      },
+      "media.gmp-manager.url": {
+        "Value": "",
+        "Status": "locked"
+      },
+      "media.gmp-manager.updateEnabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "devtools.telemetry.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.formautofill.addresses.capture.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.formautofill.creditCards.aria.description": {
+        "Value": false,
+        "Status": "locked"
+      }
+    },
+    "GenerativeAI": {
+      "Enabled": false,
+      "Chatbot": false,
+      "LinkPreviews": false,
+      "TabGroups": false,
+      "Locked": true
+    },
+    "AIControls": {
+      "Default": {
+        "Value": "blocked",
+        "Locked": true
+      },
+      "Translations": {
+        "Value": "available",
+        "Locked": false
+      },
+      "PDFAltText": {
+        "Value": "available",
+        "Locked": false
+      },
+      "SmartTabGroups": {
+        "Value": "blocked",
+        "Locked": true
+      },
+      "LinkPreviewKeyPoints": {
+        "Value": "blocked",
+        "Locked": true
+      },
+      "SidebarChatbot": {
+        "Value": "blocked",
+        "Locked": true
+      },
+      "SmartWindow": {
+        "Value": "blocked",
+        "Locked": true
+      }
+    },
+    "SearchEngines": {
+      "Remove": [
+        "Perplexity",
+        "Bing"
+      ]
+    },
+    "IPProtectionAvailable": true
+  }
+}
